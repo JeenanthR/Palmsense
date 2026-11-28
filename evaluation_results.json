@@ -1,0 +1,85 @@
+{
+  "results": {
+    "lines": {
+      "FAR": 0.0,
+      "FRR": 0.0,
+      "accuracy": 1.0,
+      "TP": 12,
+      "FN": 0,
+      "FP": 0,
+      "TN": 60,
+      "genuine_trials": 12,
+      "impostor_trials": 60,
+      "threshold": 0.5352,
+      "calibration_EER": 0.008333333333333333,
+      "test_EER": 0.0
+    },
+    "lbp": {
+      "FAR": 0.0,
+      "FRR": 0.0,
+      "accuracy": 1.0,
+      "TP": 12,
+      "FN": 0,
+      "FP": 0,
+      "TN": 60,
+      "genuine_trials": 12,
+      "impostor_trials": 60,
+      "threshold": 0.9943,
+      "calibration_EER": 0.0,
+      "test_EER": 0.0
+    },
+    "fusion": {
+      "FAR": 0.0,
+      "FRR": 0.0,
+      "accuracy": 1.0,
+      "TP": 12,
+      "FN": 0,
+      "FP": 0,
+      "TN": 60,
+      "genuine_trials": 12,
+      "impostor_trials": 60,
+      "threshold": 0.5609,
+      "calibration_EER": 0.0,
+      "test_EER": 0.0
+    }
+  },
+  "calibrated_matching": {
+    "decision_method": "fusion",
+    "thresholds": {
+      "lines": 0.5352,
+      "lbp": 0.9943,
+      "fusion": 0.5609
+    },
+    "norm": {
+      "lines": [
+        0.052,
+        0.9704
+      ],
+      "lbp": [
+        0.9878,
+        0.9977
+      ]
+    },
+    "fusion_weight_lines": 0.5,
+    "calibrated_on": "synthetic test set (re-calibrate with your real dataset in Dashboard > Evaluation)"
+  },
+  "calibration_people": [
+    "P01",
+    "P03",
+    "P05",
+    "P07",
+    "P09",
+    "P11"
+  ],
+  "test_people": [
+    "P02",
+    "P04",
+    "P06",
+    "P08",
+    "P10",
+    "P12"
+  ],
+  "mean_latency_ms": 32.75205000924567,
+  "failure_to_acquire": [],
+  "notes": []
+}
