@@ -1,0 +1,10 @@
+# secrets & biometric data - never commit
+.env
+data/
+dataset/
+*.db
+*.key
+__pycache__/
+*.pyc
+.venv/
+venv/
