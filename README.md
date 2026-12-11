@@ -1,11 +1,16 @@
 # 🖐️ PalmSense — Palm Biometric Authentication & AI Palmistry
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://palmsense-app.streamlit.app/)
+
+🔗 **Live Demo:** [https://palmsense-app.streamlit.app/](https://palmsense-app.streamlit.app/)
+
 **PalmSense** is a full-stack Python & Streamlit web application built as a **Digital Image Processing (DIP)** project. It combines a computer-vision palm biometric authentication pipeline with a Retrieval-Augmented Generation (RAG) and Google Gemini-powered AI palmistry reader, multi-language report generator, and context-aware chatbot.
 
 ---
 
 ## 📋 Table of Contents
 
+- [Live Demo](#-live-demo)
 - [Overview](#-overview)
 - [Key Features](#-key-features)
 - [System Architecture & Pipeline](#-system-architecture--pipeline)
@@ -21,6 +26,14 @@
 - [Troubleshooting & Complete Fix Guide](#-troubleshooting--complete-fix-guide)
 - [GitHub Upload Checklist](#-github-upload-checklist)
 - [Disclaimer](#-disclaimer)
+
+---
+
+## 🌐 Live Demo
+
+Try the deployed application directly in your browser without any local setup:
+
+👉 **[Launch PalmSense App](https://palmsense-app.streamlit.app/)**
 
 ---
 
@@ -87,7 +100,7 @@ PalmSense demonstrates how classical Digital Image Processing techniques can be 
 ## 📁 Project Structure
 
 ```text
-PalmSense/
+Palmsense/
 ├── app.py                  # Main Streamlit entry point, sidebar & role-based navigation
 ├── palmsense/              # Core application package
 │   ├── config.py           # Environment variable loader (.env) & app configuration
@@ -127,12 +140,12 @@ PalmSense/
 
 ## 🚀 How to Run (Step-by-Step Guide)
 
-### Step 1: Clone or Extract the Project
+### Step 1: Clone the Repository
 ```bash
-git clone [https://github.com/your-username/PalmSense.git](https://github.com/your-username/PalmSense.git)
-cd PalmSense
+git clone [https://github.com/JeenanthR/Palmsense.git](https://github.com/JeenanthR/Palmsense.git)
+cd Palmsense
 ```
-*(If downloaded as a `.zip` file, extract it and open your terminal or Command Prompt inside the folder containing `app.py`—for example: `cd /d "C:\path\to\PalmSense"`).*
+*(If downloaded as a `.zip` file, extract it and open your terminal or Command Prompt inside the folder containing `app.py`.)*
 
 ### Step 2: Create and Activate a Fresh Virtual Environment
 If a `.venv` folder came bundled from another machine, delete it first and create a clean one:
