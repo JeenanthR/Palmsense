@@ -30,17 +30,17 @@ LIGHT_VARS = """
   --ps-shadow: 0 1px 2px rgba(15, 22, 35, 0.04);
   --ps-scroll: #C9D0DA;
   --ps-bg-image:
-    radial-gradient(circle at 85% 12%, rgba(31, 85, 196, 0.08), transparent 42%),
-    radial-gradient(circle at 12% 88%, rgba(99, 102, 241, 0.06), transparent 45%),
-    radial-gradient(circle at 50% 45%, rgba(14, 165, 233, 0.04), transparent 55%),
+    radial-gradient(circle at 82% 14%, rgba(31, 85, 196, 0.12), transparent 45%),
+    radial-gradient(circle at 14% 84%, rgba(99, 102, 241, 0.10), transparent 48%),
+    radial-gradient(circle at 50% 48%, rgba(14, 165, 233, 0.06), transparent 55%),
     var(--ps-bg);
   --ps-glass-bg: rgba(255, 255, 255, 0.78);
 """
 
 DARK_VARS = """
   color-scheme: dark;
-  --ps-bg: #0A0C10;
-  --ps-sidebar: #0D1015;
+  --ps-bg: #070B14;
+  --ps-sidebar: #0B101D;
   --ps-surface: #12151B;
   --ps-surface-2: #171B22;
   --ps-sunken: #0D1014;
@@ -53,21 +53,21 @@ DARK_VARS = """
   --ps-accent-solid: #3F72DE;
   --ps-accent-hover: #5A89EA;
   --ps-accent-fg: #FFFFFF;
-  --ps-accent-soft: rgba(127, 166, 245, 0.12);
+  --ps-accent-soft: rgba(127, 166, 245, 0.14);
   --ps-ok: #3DC58B;
   --ps-warn: #E2A93B;
   --ps-danger: #EE6B64;
   --ps-ok-bg: rgba(61, 197, 139, 0.10);
   --ps-warn-bg: rgba(226, 169, 59, 0.10);
   --ps-danger-bg: rgba(238, 107, 100, 0.10);
-  --ps-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --ps-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
   --ps-scroll: #2A3240;
   --ps-bg-image:
-    radial-gradient(circle at 85% 12%, rgba(63, 114, 222, 0.16), transparent 42%),
-    radial-gradient(circle at 12% 88%, rgba(99, 102, 241, 0.11), transparent 45%),
-    radial-gradient(circle at 50% 45%, rgba(14, 165, 233, 0.05), transparent 55%),
-    var(--ps-bg);
-  --ps-glass-bg: rgba(18, 21, 27, 0.68);
+    radial-gradient(circle at 82% 14%, rgba(59, 130, 246, 0.34), transparent 45%),
+    radial-gradient(circle at 14% 84%, rgba(99, 102, 241, 0.28), transparent 48%),
+    radial-gradient(circle at 50% 48%, rgba(14, 165, 233, 0.12), transparent 55%),
+    linear-gradient(180deg, #070B14 0%, #0A0E1A 100%);
+  --ps-glass-bg: rgba(15, 23, 42, 0.58);
 """
 
 BASE_CSS = """
@@ -197,8 +197,8 @@ html { scroll-behavior: smooth; }
 /* ============ 5. CARDS ============ */
 .ps-card {
   background: var(--ps-glass-bg);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--ps-border); border-radius: var(--ps-radius);
   padding: 18px 20px; height: 100%; display: flex; flex-direction: column; justify-content: flex-start;
   box-shadow: var(--ps-shadow); transition: border-color 0.15s ease;
@@ -211,8 +211,8 @@ html { scroll-behavior: smooth; }
 /* ============ 6. CONTAINERS ============ */
 [data-testid="stVerticalBlockBorderWrapper"], [class*="st-key-ps-box"], div[data-testid="stForm"], [data-testid="stExpander"] {
   background: var(--ps-glass-bg) !important;
-  backdrop-filter: blur(10px) !important;
-  -webkit-backdrop-filter: blur(10px) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
   border: 1px solid var(--ps-border) !important;
   border-radius: var(--ps-radius) !important;
   box-shadow: var(--ps-shadow) !important;
@@ -225,8 +225,8 @@ html { scroll-behavior: smooth; }
 /* ============ 7. KPI TILES ============ */
 .ps-stat, [data-testid="stMetric"] {
   background: var(--ps-glass-bg) !important;
-  backdrop-filter: blur(10px) !important;
-  -webkit-backdrop-filter: blur(10px) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
   border: 1px solid var(--ps-border) !important;
   border-radius: var(--ps-radius) !important;
   padding: 14px 18px !important;
@@ -254,8 +254,8 @@ html { scroll-behavior: smooth; }
   display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   border: 1px solid var(--ps-border); border-radius: var(--ps-radius); overflow: hidden;
   background: var(--ps-glass-bg);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 .ps-step { padding: 12px 16px; border-right: 1px solid var(--ps-border); display: flex; flex-direction: column; gap: 4px; }
 .ps-step:last-child { border-right: none; }
@@ -333,13 +333,13 @@ div[data-baseweb="input"] > div:focus-within, div[data-baseweb="textarea"] > div
 [data-testid="stRadio"] label p, [data-testid="stCheckbox"] label p, [data-testid="stToggle"] label p { color: var(--ps-text-soft) !important; }
 
 /* Chat */
-[data-testid="stChatMessage"] { background: var(--ps-glass-bg) !important; backdrop-filter: blur(10px) !important; -webkit-backdrop-filter: blur(10px) !important; border: 1px solid var(--ps-border) !important; border-radius: var(--ps-radius) !important; padding: 0.9rem 1.1rem !important; box-shadow: none !important; }
+[data-testid="stChatMessage"] { background: var(--ps-glass-bg) !important; backdrop-filter: blur(12px) !important; -webkit-backdrop-filter: blur(12px) !important; border: 1px solid var(--ps-border) !important; border-radius: var(--ps-radius) !important; padding: 0.9rem 1.1rem !important; box-shadow: none !important; }
 [data-testid="stChatInput"] { background: var(--ps-surface) !important; border: 1px solid var(--ps-border-strong) !important; border-radius: var(--ps-radius) !important; }
 [data-testid="stChatInput"] textarea { color: var(--ps-text) !important; }
 [data-testid="stBottom"], [data-testid="stBottomBlockContainer"] { background: transparent !important; }
 [data-testid="stImage"] img { border-radius: var(--ps-radius) !important; border: 1px solid var(--ps-border) !important; }
 
-.ps-empty { text-align: center; padding: 40px 24px; border-radius: var(--ps-radius); background: var(--ps-glass-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px dashed var(--ps-border-strong); margin: 12px 0; }
+.ps-empty { text-align: center; padding: 40px 24px; border-radius: var(--ps-radius); background: var(--ps-glass-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px dashed var(--ps-border-strong); margin: 12px 0; }
 .ps-empty .em-icon { font-family: var(--ps-font-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ps-accent); margin-bottom: 8px; }
 .ps-empty h4 { margin: 0 0 4px 0 !important; font-size: 0.98rem !important; font-weight: 600 !important; color: var(--ps-text) !important; }
 .ps-empty p { margin: 0 !important; font-size: 0.86rem !important; color: var(--ps-muted) !important; }
